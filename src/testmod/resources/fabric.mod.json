@@ -1,0 +1,21 @@
+{
+    "schemaVersion": 1,
+    "id": "resourcefulconfig-addons-testmod",
+    "version": "1.0.0",
+    "name": "ResourcefulConfig Addons Test",
+    "description": "",
+    "license": "MIT",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "me.owdding.resourecfulconfigaddons.test.ResourcefulConfigAddonsTest"
+        ]
+    },
+    "custom": {
+        "modmenu": {
+            "badges": [
+                "library"
+            ]
+        }
+    }
+}
