@@ -1,0 +1,16 @@
+[versions]
+
+fabric-loader = "0.20.1"
+
+meowdding-auto-mixins = "1.0.11"
+
+fabric-loom = "1.19-SNAPSHOT"
+
+[libraries]
+
+fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric-loader" }
+
+[plugins]
+meowdding-auto-mixins = { id = "me.owdding.auto-mixins", version.ref = "meowdding-auto-mixins" }
+
+fabric-loom = { id = "net.fabricmc.fabric-loom", version.ref = "fabric-loom" }

@@ -1,0 +1,31 @@
+{
+    "schemaVersion": 1,
+    "id": "resourcefulconfig-addons",
+    "version": "${version}",
+    "name": "ResourcefulConfig Addons",
+    "description": "",
+    "authors": [],
+    "license": "MIT",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "me.owdding.resourcefulconfigaddons.ResourcefulConfigAddons"
+        ]
+    },
+    "mixins": [
+        "resourcefulconfig-addons.mixins.json"
+    ],
+    "accessWidener": "resourcefulconfig-addons.ct",
+    "depends": {
+        "fabricloader": ">=${loader}",
+        "minecraft": "${minecraft}",
+        "resourcefulconfig": ">=${rconfig}"
+    },
+    "custom": {
+        "modmenu": {
+            "badges": [
+                "library"
+            ]
+        }
+    }
+}
